@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds the Vitra ISO with archiso.  (c) 2026 34 & Claude - GPL-3.0-or-later
+# Builds the Vitra ISO with archiso.  (c) 2026 34 & Buffy - GPL-3.0-or-later
 #   ./build.sh            -> out/vitra-YYYY.MM.DD-x86_64.iso
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"

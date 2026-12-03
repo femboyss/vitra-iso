@@ -3,7 +3,7 @@
 The live / installer ISO of **Vitra**, an Arch-based Linux distribution.
 Boot it and **vitrainstall** starts right away, fullscreen (no desktop, no top bar).
 
-(c) 2026 34 & Claude. Licensed under GPL-3.0-or-later. Based on archiso's `releng` profile.
+(c) 2026 34 & Buffy. Licensed under GPL-3.0-or-later. Based on archiso's `releng` profile.
 
 ## Download
 
@@ -62,4 +62,4 @@ Live-/Installations-ISO von **Vitra**. Booten, und vitrainstall startet sofort i
 Download mit dem Befehl oben (`downloadvitra` setzt geteilte ISOs selbst zusammen und prueft sie),
 bauen mit `./build.sh`, veroeffentlichen mit `./release.sh`.
 
-(c) 2026 34 & Claude. Lizenz: GPL-3.0-or-later.
+(c) 2026 34 & Buffy. Lizenz: GPL-3.0-or-later.

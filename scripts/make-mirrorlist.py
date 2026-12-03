@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Builds the mirrorlist that ships in the Vitra ISO - (c) 2026 34 & Claude - GPL-3.0-or-later
+# Builds the mirrorlist that ships in the Vitra ISO - (c) 2026 34 & Buffy - GPL-3.0-or-later
 #
 # Uses the official Arch mirror status (archlinux.org/mirrors/status/json) at ISO build time:
 # only HTTPS mirrors that are fully synced and in good shape, mirrors near Austria first,

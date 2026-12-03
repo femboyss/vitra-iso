@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Vitra live session: vitrainstall fullscreen in a kiosk Wayland compositor
-# (c) 2026 34 & Claude - GPL-3.0-or-later
+# (c) 2026 34 & Buffy - GPL-3.0-or-later
 #
 # Start chain, so there is always an installer on screen:
 #   1. sway kiosk + vitrainstall            normal; keyboard layout changes work live

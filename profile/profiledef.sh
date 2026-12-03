@@ -3,7 +3,7 @@
 
 iso_name="vitra"
 iso_label="VITRA_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
-iso_publisher="Vitra (34 & Claude) <https://femboyss.github.io/vitra-web>"
+iso_publisher="Vitra (34 & Buffy) <https://femboyss.github.io/vitra-web>"
 iso_application="Vitra Live/Installer"
 iso_version="$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y.%m.%d)"
 install_dir="arch"

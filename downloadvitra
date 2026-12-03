@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # downloadvitra: download the newest Vitra ISO (also when it is split into parts),
-# put it back together and check it.  (c) 2026 34 & Claude - GPL-3.0-or-later
+# put it back together and check it.  (c) 2026 34 & Buffy - GPL-3.0-or-later
 #
 #   curl -fsSL https://github.com/femboyss/vitra-iso/releases/latest/download/downloadvitra | bash
 #   bash downloadvitra [version]      e.g. bash downloadvitra 2026.11.24

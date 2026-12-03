@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Boot the newest Vitra ISO in QEMU (UEFI, GTK window, no GL: works with Nvidia + Wayland,
 # where run_archiso's SDL display crashes). Comes with a 30 GB test disk (/dev/vda in the VM),
-# your real disks are never visible to the VM.  (c) 2026 34 & Claude - GPL-3.0-or-later
+# your real disks are never visible to the VM.  (c) 2026 34 & Buffy - GPL-3.0-or-later
 #
 #   ./test-vm.sh            boot the ISO (test disk is kept between runs)
 #   ./test-vm.sh --fresh    new empty test disk

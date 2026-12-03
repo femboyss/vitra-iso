@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Publishes the newest ISO as a GitHub release of femboyss/vitra-iso.
-# (c) 2026 34 & Claude - GPL-3.0-or-later
+# (c) 2026 34 & Buffy - GPL-3.0-or-later
 # ISOs over 1.9 GiB are split into parts (GitHub allows < 2 GiB per file);
 # downloadvitra puts them back together and checks SHA256SUMS.
 set -euo pipefail
@@ -30,7 +30,7 @@ fi
 cp "$ROOT/downloadvitra" "$stage/downloadvitra"
 files+=("$stage/SHA256SUMS" "$stage/downloadvitra")
 
-notes="Vitra $ver (c) 2026 34 & Claude
+notes="Vitra $ver (c) 2026 34 & Buffy
 
 Download and check in one go:
 \`\`\`

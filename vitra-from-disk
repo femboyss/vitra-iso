@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # vitra-from-disk: start the Vitra live ISO from the INTERNAL disk, for machines whose
 # firmware refuses to boot from USB (school laptops ...). Needs an existing Linux with
-# systemd-boot.  (c) 2026 34 & Claude - GPL-3.0-or-later
+# systemd-boot.  (c) 2026 34 & Buffy - GPL-3.0-or-later
 #
 #   sudo bash vitra-from-disk                 ISO from the plugged-in Vitra USB stick
 #   sudo bash vitra-from-disk path/to.iso     ISO file you downloaded
